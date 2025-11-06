@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tamu Restaurant</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg" style="background-color: #343a40;">
+    <div class="container">
+        <!-- Restaurant Name -->
+        <a class="navbar-brand text-white" href="#">Tamu Restaurant</a>
+
+
+        
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+            <ul class="navbar-nav">
+                <li class="nav-item"><a class="nav-link text-white" href="/home.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="/menu.html">Menu</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="/about.html">About Us</a></li>
+                <li class="nav-item"><a class="nav-link text-white" href="/contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </div>
+</nav>
+
+<!-- Sections -->
+
+<section id="home" class="py-2">
+    <div class="container">
+        <h1>Home</h1>
+    </div>
+</section>
+
+<section class="hero d-flex align-items-center justify-content-center text-center" 
+ style="background-image: url('images/dish.jpg');  
+                background-size: cover; 
+                background-position: center; 
+                height: 80vh;">
+    <div class="container">
+        <h1 class="display-4 text-white">Welcome to Tamu Restaurant</h1>
+        <a href="/menu.html" class="btn btn-primary btn-lg mt-3">Explore Our Menu</a>
+    </div>
+</section>
+
+<section id="about" class="py-5 bg-light text-center">
+    <div class="container">
+        <div class="row justify-content-center">
+          
+          
+            <div class="col-md-6">
+                <h1 class="mb-3">About Tamu Restaurant</h1>
+                <p>
+                    Welcome to <strong>Tamu Restaurant</strong>, where tradition meets taste. 
+                    Inspired by the Swahili word <em>"Tamu"</em>, meaning <em>delicious</em>, 
+                    we are passionate about creating dishes that delight the senses and bring people together.
+                </p>
+                <p>
+                    Since opening our doors, we’ve been committed to offering fresh, locally sourced ingredients 
+                    crafted into flavorful meals that reflect the vibrant fusion of African and international cuisines. 
+                    Whether you’re joining us for a casual lunch, a romantic dinner, or a family celebration, 
+                    our warm atmosphere and friendly staff make every visit special.
+                </p>
+                <p>
+                    At Tamu, food is more than a meal — it’s an experience to be shared. 
+                    Come taste the difference, and discover why every bite is <em>truly Tamu</em>.
+                </p>
+
+                <a href="/menu.html" class="btn btn-primary mt-3">Explore Our Menu</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+<section id="contact" class="py-5">
+    <div class="container">
+        <h1 class="text-center mb-4">Contact Us</h1>
+        <p class="text-center mb-5">We’d love to hear from you! Please fill out the form below and we’ll get back to you soon.</p>
+
+        <div class="row justify-content-center">
+            <div class="col-lg-6">
+                <form>
+                    <!-- Name -->
+                    <div class="mb-3">
+                        <label for="name" class="form-label">Full Name</label>
+                        <input type="text" class="form-control" id="name" placeholder="Enter your name" required>
+                    </div>
+
+                    <!-- Email -->
+                    <div class="mb-3">
+                        <label for="email" class="form-label">Email Address</label>
+                        <input type="email" class="form-control" id="email" placeholder="Enter your email" required>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="mb-3">
+                        <label for="message" class="form-label">Message</label>
+                        <textarea class="form-control" id="message" rows="5" placeholder="Write your message here..." required></textarea>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <div class="text-center">
+                        <button type="submit" class="btn btn-primary px-5">Send Message</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="bg-dark text-white py-4">
+    <div class="container text-center">
+        <!-- Social Media Icons -->
+        <div class="mb-3">
+            <a href="#" class="text-white me-3">
+                <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="#" class="text-white me-3">
+                <i class="fab fa-twitter"></i>
+            </a>
+            <a href="#" class="text-white me-3">
+                <i class="fab fa-instagram"></i>
+            </a>
+            <a href="#" class="text-white">
+                <i class="fab fa-linkedin-in"></i>
+            </a>
+        </div>
+
+        <!-- Copyright -->
+        <p class="mb-0">
+            &copy; 2025 <strong>Tamu Restaurant</strong>. All rights reserved.
+        </p>
+    </div>
+</footer>
+
+
+<!-- Bootstrap JS -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
